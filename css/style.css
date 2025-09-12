@@ -63,7 +63,6 @@ body{
 #container{
     width: 1320px;
     margin: 0 auto;
-    padding-bottom: 100px ;
 }
 .main_text{
     text-align: center;
@@ -79,7 +78,7 @@ h1{
 #best{
     width: 1320px;
     margin: 0 auto;
-    padding: 80px 0;
+    padding: 150px 0;
 }
 .best_slide{
     position: relative;
@@ -118,7 +117,7 @@ h1{
 .text_box{
     padding-top: 30px;
 }
-.text_box h1{
+h1{
     font-size: 36px;
 }
 .story_in  p{
@@ -430,6 +429,7 @@ span{
     height: 565px;
     margin: 0 auto;
     background: url(../images/centerimg_bg.png) no-repeat center;
+    margin-bottom: 80px;
 }
 .centertext{
     height: 565px;
@@ -439,13 +439,14 @@ span{
     padding-top: 270px;
 }
 #how{
-    padding-top: 280px;
+    padding-top: 100px;
+    padding-bottom: 100px;
     margin: 0 auto;
 }
 .how_img{
     display: flex;
     justify-content: center;
-    padding-top: 120px;
+    padding-top: 80px;
 }
 .how_text{
      width: 1320px;
@@ -467,7 +468,8 @@ span{
     padding-top: 20px;
 }
 #qna{
-   padding: 180px 0;
+   padding-top: 120px;
+   padding-bottom: 180px;
 }
 .qna_in{
     width: 1320px;
@@ -483,7 +485,7 @@ span{
 }
 .H1{
     padding-top: 350px;
-    font-size: 32px;
+    font-size: 54px;
 }
 .board{
     display: flex;
@@ -578,7 +580,7 @@ span{
 .about_in{
      display: flex;
     justify-content: space-between;
-    width: 1700px;
+    width: 1320px;
     margin: 0 auto;
     padding-top: 20px;
 }
@@ -589,5 +591,3 @@ span{
     display: block;
     padding-right: 20px;
 }
-
-
