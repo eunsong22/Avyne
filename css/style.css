@@ -77,6 +77,8 @@ h1{
     padding-bottom: 30px;
 }
 #best{
+    width: 1320px;
+    margin: 0 auto;
     padding: 80px 0;
 }
 .best_slide{
@@ -587,4 +589,5 @@ span{
     display: block;
     padding-right: 20px;
 }
+
 
